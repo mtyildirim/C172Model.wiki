@@ -4,9 +4,8 @@ Cessna 172 Skyhawk 4 kişilik, yüksek kanatlı, tek motorlu Cessna modelidir. D
 
 https://tr.wikipedia.org/wiki/Cessna_172
 
-![image](https://user-images.githubusercontent.com/85287462/212493833-8ca2d5ef-e9f1-4c14-a238-9ab8ab4a81a9.png)
-
 ###### Cessna 172
+![image](https://user-images.githubusercontent.com/85287462/212493833-8ca2d5ef-e9f1-4c14-a238-9ab8ab4a81a9.png)
 
 ## Nonlineer 6 Dereceli Dinamik Model 
 
@@ -22,14 +21,12 @@ S = 16m2, b = 11 m , Cbar = 1.45 m olarak kullanılmıştır.
 ## Sensör Füzyonu 
 Sensör füzyonu, sensör ölçümlerinde oluşacak belirsizlikleri giderebilmek için bir veya birden fazla sensörün verisinin çeşitli algoritmalar ile birleştirilmesi sürecine verilen isimdir.Ataletsel ölçü birimleri, GNSS alıcıları, LIDAR, SONAR, kameralar vb füzyonlanabilecek sensörlere birkaç örnektir.Belirsizliğin giderilmesi; daha isabetli, daha doğru ve daha tutarlı sonuçlar elde etmek anlamına gelmektedir.Sensör füzyonu yapabilmek için birçok metod ve algoritma bulunmaktadır. Bunlardan bazıları ; Kalman Filtresi, Bayes Ağları, Dempster-Shafer teorisi ve Gauss Süreçleri’dir.Sensör füzyonu ayrıca son yıllarda revaçta olan akademik bir araştırma konusudurve üzerinde birçok çalışma mevcuttur.Bir otonom aracın, çevresini belirsizlik bulunmadan doğru algılaması elzemdir. Araç algıladığı verilere göre yol planlama ve yol takibi gibi süreçleri yöneteceğinden çevre bilgisinin doğru alınması gerekmektedir.Yanlış alınan verilere göre, yol planlaması veya takibi bir faciaya neden olabilir. Sensör füzyonu algoritmaları hayata geçirilirken sensörlerin güçlü ve zayıf yönleri dikkate alınmalıdır. Örnek olarak Jiroskopların merkezlerinde zamana bağlı bir kayma olacağından, bir süre sonra ölçümler hatalı olarak gelmeye başlayacaktır.Bu hata aracın oryantasyonunun ölçümünün hatalı olmasına sebep olur. Farklı bir sensör olan İvmeölçer ise iç titreşimlerinden dolayı sürekli düşük frekanslı sensör gürültüsüne sahiptir fakat uzun sürelerde genel olarak doğru sonuç verir. Bu iki sensörün verilerini füzyonlayarak aracın oryantasyonu daha isabetli bir şekilde ölçülebilir. Bu iki sensörün füzyonlandığı algoritmaya «Tümleyici Filtre» denir. Tümleyici filtre, sensör füzyonunun en basit örneklerinden birisidir.
 
-![image](https://user-images.githubusercontent.com/85287462/212494278-088dd46c-b3be-4c02-abf2-5abba76f00a9.png)
-
 ###### Tümleyici Filtre
+![image](https://user-images.githubusercontent.com/85287462/212494278-088dd46c-b3be-4c02-abf2-5abba76f00a9.png)
 
 Sensör Füzyonu için kullanılabilecek algoritmalardan biride «Kalman Filtresi»’dir. 1960 yılında Rudolf Kalman tarafından bir durum kestirimcisi olarak geliştirilmiştir. Kalman filtresi; gürültü,ölçümler ve diğer belirsizlikleri kullanarak normal ölçümlere göre daha isabetli veriler verebilir. Kalman Filtresi’nin birden fazla çeşidi vardır. Bunlara örnek olarak; EKF, UKF, EnKF, CKF gösterilebilir. Kalman Filtresi ayrıca bir Sensör Füzyonu algoritması olarak kullanılabilir.
 
-![image](https://user-images.githubusercontent.com/85287462/212494300-c3215ce5-4890-4695-bcaa-94ed77264803.png)
-
 ###### Kalman Filtresinin Algoritması 
+![image](https://user-images.githubusercontent.com/85287462/212494300-c3215ce5-4890-4695-bcaa-94ed77264803.png)
 
 
