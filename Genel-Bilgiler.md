@@ -17,3 +17,16 @@ sabit kabul edilmiştir.
 Bu projede Ɪ = 1285.3154279 0 −161.5
 0 1824.9309767 0−161.5 0 2666.893931, M = 815 Kg ve sabit,
 S = 16m2, b = 11 m , Cbar = 1.45 m olarak kullanılmıştır.
+
+## Sensör Füzyonu 
+Sensör füzyonu, sensör ölçümlerinde oluşacak belirsizlikleri giderebilmek için bir veya birden fazla sensörün verisinin çeşitli algoritmalar ile birleştirilmesi sürecine verilen isimdir.Ataletsel ölçü birimleri, GNSS alıcıları, LIDAR, SONAR, kameralar vb füzyonlanabilecek sensörlere birkaç örnektir.Belirsizliğin giderilmesi; daha isabetli, daha doğru ve daha tutarlı sonuçlar elde etmek anlamına gelmektedir.Sensör füzyonu yapabilmek için birçok metod ve algoritma bulunmaktadır. Bunlardan bazıları ; Kalman Filtresi, Bayes Ağları, Dempster-Shafer teorisi ve Gauss Süreçleri’dir.Sensör füzyonu ayrıca son yıllarda revaçta olan akademik bir araştırma konusudurve üzerinde birçok çalışma mevcuttur.Bir otonom aracın, çevresini belirsizlik bulunmadan doğru algılaması elzemdir. Araç algıladığı verilere göre yol planlama ve yol takibi gibi süreçleri yöneteceğinden çevre bilgisinin doğru alınması gerekmektedir.Yanlış alınan verilere göre, yol planlaması veya takibi bir faciaya neden olabilir. Sensör füzyonu algoritmaları hayata geçirilirken sensörlerin güçlü ve zayıf yönleri dikkate alınmalıdır. Örnek olarak Jiroskopların merkezlerinde zamana bağlı bir kayma olacağından, bir süre sonra ölçümler hatalı olarak gelmeye başlayacaktır.Bu hata aracın oryantasyonunun ölçümünün hatalı olmasına sebep olur. Farklı bir sensör olan İvmeölçer ise iç titreşimlerinden dolayı sürekli düşük frekanslı sensör gürültüsüne sahiptir fakat uzun sürelerde genel olarak doğru sonuç verir. Bu iki sensörün verilerini füzyonlayarak aracın oryantasyonu daha isabetli bir şekilde ölçülebilir. Bu iki sensörün füzyonlandığı algoritmaya «Tümleyici Filtre» denir. Tümleyici filtre, sensör füzyonunun en basit örneklerinden birisidir.
+
+![image](https://user-images.githubusercontent.com/85287462/212494278-088dd46c-b3be-4c02-abf2-5abba76f00a9.png)
+Tümleyici Filtre
+
+Sensör Füzyonu için kullanılabilecek algoritmalardan biride «Kalman Filtresi»’dir. 1960 yılında Rudolf Kalman tarafından bir durum kestirimcisi olarak geliştirilmiştir. Kalman filtresi; gürültü,ölçümler ve diğer belirsizlikleri kullanarak normal ölçümlere göre daha isabetli veriler verebilir. Kalman Filtresi’nin birden fazla çeşidi vardır. Bunlara örnek olarak; EKF, UKF, EnKF, CKF gösterilebilir. Kalman Filtresi ayrıca bir Sensör Füzyonu algoritması olarak kullanılabilir.
+
+![image](https://user-images.githubusercontent.com/85287462/212494300-c3215ce5-4890-4695-bcaa-94ed77264803.png)
+Kalman Filtresinin Algoritması 
+
+
