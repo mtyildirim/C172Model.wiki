@@ -9,7 +9,7 @@ Cessna 172
 
 ## Nonlineer 6 Dereceli Dinamik Model 
 
-Dinamik model kararlılık katsayıları ile oluşturulmuş ve MATLAB'da .m dosyası olarak kodlanmıştır.Kararlılık Katsayıları ile hesaplanan Aerodinamik Katsayılar aracın Aerodinamik etkilere ve sistem girişlerine olan etkilerini belirten katsayılardır ve geliştirilen dinamik modelin hareket 
+Dinamik model kararlılık katsayıları ve Aerodinamik Katsayılar ile oluşturulmuş ve MATLAB'da .m dosyası olarak kodlanmıştır.Kararlılık Katsayıları ile hesaplanan Aerodinamik Katsayılar aracın Aerodinamik etkilere ve sistem girişlerine olan etkilerini belirten katsayılardır ve geliştirilen dinamik modelin hareket 
 denklemlerinde kullanılmıştır.Hareket denklemleri olarak Newton Euler Denklemleri kullanılmıştır.Simülasyon 100 saniye ve 0.01 saniye sabit adım ile koşturulacaktır.Sabit kanatlı hava araçlarının dinamik modellerinin geliştirebilmesi için çeşitli 
 değerlerin önceden belirlenmesi gerekmektedir.Bunlar ; Atalet Matrisi( Ɪ ), Kütle( m ) ,Kanat 
 Alanı( S ), Kanat Açıklığı( b ),Ortalama Aerodinamik Veter ( Cbar )’dır. Yerçekimi = -9.81 𝑚𝑠2 sabit, Hava yoğunlu = 1.225 𝑘𝑔𝑚3
